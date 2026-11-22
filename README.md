@@ -4,7 +4,7 @@ Multi-agent AI insurance claim analysis — rebuilt as a production-shaped
 Next.js SaaS. This replaces the original Streamlit prototype (kept for
 reference in `legacy-streamlit/`) with a real app: marketing site, auth,
 and a full claims dashboard, themed with the lotus-pond palette from the
-brand reference image. 
+brand reference image.
 
 ## Stack
 
@@ -29,9 +29,8 @@ the floating decision card, and the wave dividers between sections.
 
 Type: **Fraunces** (display, headings) + **Manrope** (body) + **JetBrains
 Mono** (claim numbers, scores, timestamps). All three load via
-`next/font/google` in `src/app/layout.tsx` — this requires network access
-to Google Fonts at build time (available on Vercel; not available in this
-sandboxed environment, so a full `next build` could not be verified here).
+`next/font/google` in `src/app/layout.tsx`, so the build needs network
+access to Google Fonts.
 
 ## Getting started
 
@@ -43,7 +42,10 @@ npx prisma db seed          # optional: demo org + user
 npm run dev
 ```
 
-Demo login after seeding: `demo@meridianmutual.com` / `clarity-demo-2026`.
+Demo login after seeding (local development only): `demo@meridianmutual.com` / `clarity-demo-2026`.
+
+The seed script is not part of `npm run build`, so production deployments never
+create this demo account. Run `npm run db:seed` yourself if you want it locally.
 
 ## What's wired up vs. stubbed
 
@@ -87,3 +89,17 @@ src/lib/                 db.ts, auth.ts, ai-pipeline.ts, mock-data.ts
 prisma/schema.prisma     data model
 legacy-streamlit/        original Streamlit app, kept for reference
 ```
+
+## Scripts
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Start the dev server on port 3001 |
+| `npm run build` | Generate the Prisma client, sync the schema, build Next.js |
+| `npm run lint` | Run ESLint (`next lint`) |
+| `npm run db:push` | Push the Prisma schema to the database |
+| `npm run db:seed` | Create the demo organization and user |
+
+## License
+
+[MIT](LICENSE) © Ayushi N
