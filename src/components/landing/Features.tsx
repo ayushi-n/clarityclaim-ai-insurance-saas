@@ -24,7 +24,7 @@ export function Features() {
             </h2>
           </div>
           <p className="max-w-sm text-sm text-pond-400">
-            No black-box score. Every agent's raw reasoning is stored on the
+            No black-box score. Every agent’s raw reasoning is stored on the
             claim so a reviewer — or a regulator — can see exactly why a
             decision was made.
           </p>

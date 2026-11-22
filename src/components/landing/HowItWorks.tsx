@@ -52,7 +52,7 @@ export function HowItWorks() {
             The pipeline
           </p>
           <h2 className="font-display text-4xl font-medium tracking-tight text-pond-500 sm:text-5xl">
-            Six stages between a filed claim and a decision you'd defend.
+            Six stages between a filed claim and a decision you’d defend.
           </h2>
         </div>
 

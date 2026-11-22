@@ -197,7 +197,7 @@ export default function NewClaimPage() {
 
               {running && (
                 <div className="mt-4 rounded-lg bg-midnight-50 px-4 py-2.5 text-sm text-midnight-500">
-                  The agents are reading every file and cross-checking the claim — this usually takes 1–3 minutes. Don't close this tab.
+                  The agents are reading every file and cross-checking the claim — this usually takes 1–3 minutes. Don’t close this tab.
                 </div>
               )}
             </div>

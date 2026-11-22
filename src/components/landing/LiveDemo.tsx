@@ -31,7 +31,7 @@ export function LiveDemo() {
           <p className="mt-5 max-w-md text-clarity-100/70">
             Every claim gets a 0–100 clarity score from the Adjudicator. This
             is the exact threshold logic that decides whether a claim pays
-            out automatically or lands in a reviewer's queue.
+            out automatically or lands in a reviewer’s queue.
           </p>
         </div>
 

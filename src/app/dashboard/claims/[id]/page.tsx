@@ -91,7 +91,7 @@ export default async function ClaimDetailPage({ params }: { params: { id: string
               </div>
               {realClaim.findings.length === 0 ? (
                 <p className="text-sm text-pond-400">
-                  Analysis hasn't run yet. Upload the evidence, then click "Run analysis" — the agents read every
+                  Analysis hasn’t run yet. Upload the evidence, then click “Run analysis” — the agents read every
                   document, photo, audio and video file.
                 </p>
               ) : (

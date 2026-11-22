@@ -56,7 +56,7 @@ export function Sidebar() {
           <Droplets className="h-3.5 w-3.5" />
           <span className="font-medium">Clarity, settling</span>
         </div>
-        <p>Every claim's full agent reasoning is retained for audit, indefinitely.</p>
+        <p>Every claim’s full agent reasoning is retained for audit, indefinitely.</p>
       </div>
     </aside>
   );
