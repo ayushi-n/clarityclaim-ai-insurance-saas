@@ -4,11 +4,18 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    # Major upgrades (Next 15+, React 19, Tailwind 4, Zod 4) need code changes,
+    # so they are done by hand rather than by Dependabot.
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     groups:
       dependencies:
         patterns: ["*"]
-        update-types: [minor, patch]
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]
