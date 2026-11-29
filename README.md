@@ -1,8 +1,9 @@
 # ClarityClaim
 
 Multi-agent AI insurance claim analysis — rebuilt as a production-shaped
-Next.js SaaS. This replaces the original Streamlit prototype (kept for
-reference in `legacy-streamlit/`) with a real app: marketing site, auth,
+Next.js SaaS. This replaces the original Streamlit prototype (still available at the
+[`streamlit-prototype`](https://github.com/ayushi-n/clarityclaim-ai-insurance-saas/tree/streamlit-prototype)
+tag) with a real app: marketing site, auth,
 and a full claims dashboard, themed with the lotus-pond palette from the
 brand reference image.
 
@@ -87,7 +88,6 @@ src/components/auth      login/signup shell + form field
 src/components/dashboard sidebar, topbar, tables, charts, decision panel
 src/lib/                 db.ts, auth.ts, ai-pipeline.ts, mock-data.ts
 prisma/schema.prisma     data model
-legacy-streamlit/        original Streamlit app, kept for reference
 ```
 
 ## Scripts
