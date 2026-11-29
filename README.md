@@ -1,5 +1,9 @@
 # ClarityClaim
 
+[![CI](https://github.com/ayushi-n/clarityclaim-ai-insurance-saas/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushi-n/clarityclaim-ai-insurance-saas/actions/workflows/ci.yml)
+
+**Live demo:** https://clarityclaim-ai-insurance-saas.vercel.app
+
 Multi-agent AI insurance claim analysis — rebuilt as a production-shaped
 Next.js SaaS. This replaces the original Streamlit prototype (still available at the
 [`streamlit-prototype`](https://github.com/ayushi-n/clarityclaim-ai-insurance-saas/tree/streamlit-prototype)
@@ -97,6 +101,7 @@ prisma/schema.prisma     data model
 | `npm run dev` | Start the dev server on port 3001 |
 | `npm run build` | Generate the Prisma client, sync the schema, build Next.js |
 | `npm run lint` | Run ESLint (`next lint`) |
+| `npm run typecheck` | Type-check with TypeScript |
 | `npm run db:push` | Push the Prisma schema to the database |
 | `npm run db:seed` | Create the demo organization and user |
 
