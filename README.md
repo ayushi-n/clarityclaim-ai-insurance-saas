@@ -1,8 +1,13 @@
 # ClarityClaim
 
+[![CI](https://github.com/ayushi-n/clarityclaim-ai-insurance-saas/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushi-n/clarityclaim-ai-insurance-saas/actions/workflows/ci.yml)
+
+**Live demo:** https://clarityclaim-ai-insurance-saas.vercel.app
+
 Multi-agent AI insurance claim analysis — rebuilt as a production-shaped
-Next.js SaaS. This replaces the original Streamlit prototype (kept for
-reference in `legacy-streamlit/`) with a real app: marketing site, auth,
+Next.js SaaS. This replaces the original Streamlit prototype (still available at the
+[`streamlit-prototype`](https://github.com/ayushi-n/clarityclaim-ai-insurance-saas/tree/streamlit-prototype)
+tag) with a real app: marketing site, auth,
 and a full claims dashboard, themed with the lotus-pond palette from the
 brand reference image.
 
@@ -87,7 +92,6 @@ src/components/auth      login/signup shell + form field
 src/components/dashboard sidebar, topbar, tables, charts, decision panel
 src/lib/                 db.ts, auth.ts, ai-pipeline.ts, mock-data.ts
 prisma/schema.prisma     data model
-legacy-streamlit/        original Streamlit app, kept for reference
 ```
 
 ## Scripts
@@ -97,6 +101,7 @@ legacy-streamlit/        original Streamlit app, kept for reference
 | `npm run dev` | Start the dev server on port 3001 |
 | `npm run build` | Generate the Prisma client, sync the schema, build Next.js |
 | `npm run lint` | Run ESLint (`next lint`) |
+| `npm run typecheck` | Type-check with TypeScript |
 | `npm run db:push` | Push the Prisma schema to the database |
 | `npm run db:seed` | Create the demo organization and user |
 
